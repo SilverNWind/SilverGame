@@ -1,0 +1,2 @@
+- This is a game community where u can bind your steam and psn or origin to quick check your game accounts's info;
+- You can also post some thread to communicuty with other players.
